@@ -1,0 +1,15 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+[gui]
+	wmstate = zoomed
+	geometry = 443x210+26+26 175 196
+[remote "origin"]
+	url = https://github.com/noha7assan/smart_ahwa
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
